@@ -28,7 +28,7 @@ FitnessGym-Website/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/DevXign/FitnessGym-Website.git
+git clone https://github.com/DevXign/Fitness.git
 cd FitnessGym-Website
 ```
 
